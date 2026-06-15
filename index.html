@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>柴窯火腿 × 雙品牌聯名｜行銷提案</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --charcoal:#271F1B;
+    --charcoal-2:#33291F;
+    --ember:#BE4A2F;
+    --ember-deep:#9A3A23;
+    --paper:#F4EEE3;
+    --paper-2:#ECE3D3;
+    --kraft:#8A6843;
+    --ink:#1C1714;
+    --smoke:#6E6157;
+    --line:#D8CDB8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    font-family:"Noto Sans TC",sans-serif;
+    background:var(--charcoal);
+    color:var(--ink);
+    line-height:1.6;
+    padding:32px 16px;
+  }
+  .sheet{
+    max-width:920px;
+    margin:0 auto;
+    background:var(--paper);
+    box-shadow:0 24px 60px rgba(0,0,0,.45);
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    background:var(--charcoal);
+    color:var(--paper);
+    padding:40px 44px 34px;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-80px;top:-80px;
+    width:320px;height:320px;border-radius:50%;
+    background:radial-gradient(circle,rgba(190,74,47,.32),transparent 68%);
+  }
+  .eyebrow{
+    font-family:"Space Mono",monospace;
+    font-size:11px;letter-spacing:.32em;text-transform:uppercase;
+    color:var(--ember);margin-bottom:18px;
+  }
+  .hero h1{
+    font-family:"Noto Serif TC",serif;font-weight:900;
+    font-size:40px;line-height:1.16;letter-spacing:.01em;
+    position:relative;z-index:1;
+  }
+  .hero h1 .x{color:var(--ember);font-style:normal;padding:0 6px;}
+  .lede{
+    margin-top:18px;max-width:640px;font-size:14.5px;
+    color:#D9CDBD;line-height:1.7;position:relative;z-index:1;
+  }
+  .meta-row{
+    margin-top:26px;display:flex;flex-wrap:wrap;gap:28px;
+    border-top:1px solid rgba(255,255,255,.14);padding-top:18px;
+    position:relative;z-index:1;
+  }
+  .meta-item .k{
+    font-family:"Space Mono",monospace;font-size:10px;
+    letter-spacing:.2em;text-transform:uppercase;color:#9E8E7E;
+  }
+  .meta-item .v{font-size:13.5px;color:var(--paper);font-weight:500;margin-top:3px;}
+
+  /* ---------- BODY ---------- */
+  .body{padding:34px 44px 14px;}
+  .section{margin-bottom:30px;}
+  .sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:14px;}
+  .sec-num{
+    font-family:"Space Mono",monospace;font-size:12px;font-weight:700;
+    color:var(--ember);
+  }
+  .sec-title{
+    font-family:"Noto Serif TC",serif;font-weight:700;font-size:19px;
+    color:var(--charcoal);
+  }
+  .sec-rule{flex:1;height:1px;background:var(--line);align-self:center;}
+
+  .lead-line{font-size:14.5px;color:var(--ink);}
+  .lead-line strong{color:var(--ember-deep);}
+
+  /* products */
+  .prod-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  .prod{
+    background:var(--paper-2);border-left:3px solid var(--kraft);
+    padding:16px 18px;
+  }
+  .prod .brand{font-family:"Noto Serif TC",serif;font-weight:700;font-size:15px;color:var(--charcoal);}
+  .prod .item{font-size:13.5px;color:var(--smoke);margin-top:4px;}
+
+  /* scope */
+  .scope-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px;}
+  .scope{
+    display:flex;gap:13px;align-items:flex-start;
+    background:var(--paper-2);padding:13px 16px;border-left:3px solid var(--ember);
+  }
+  .scope .no{
+    font-family:"Space Mono",monospace;font-weight:700;font-size:13px;
+    color:var(--ember);flex:none;line-height:1.5;
+  }
+  .scope .body-txt .t{font-size:13.5px;font-weight:700;color:var(--charcoal);}
+  .scope .body-txt .d{font-size:12px;color:var(--smoke);margin-top:2px;line-height:1.55;}
+
+  /* ---------- SIGNATURE: two-wave timeline ---------- */
+  .wave{
+    background:var(--charcoal);color:var(--paper);
+    padding:26px 30px 30px;margin:6px 0 4px;
+  }
+  .wave-cap{
+    font-family:"Space Mono",monospace;font-size:10px;letter-spacing:.24em;
+    text-transform:uppercase;color:#9E8E7E;margin-bottom:20px;
+  }
+  .track{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:0;}
+  .track::before{
+    content:"";position:absolute;left:8%;right:8%;top:13px;height:2px;
+    background:linear-gradient(90deg,var(--ember),var(--kraft));
+  }
+  .stop{position:relative;padding-top:34px;padding-right:24px;}
+  .stop:last-child{padding-right:0;padding-left:24px;}
+  .dot{
+    position:absolute;top:6px;width:16px;height:16px;border-radius:50%;
+    background:var(--ember);box-shadow:0 0 0 4px rgba(190,74,47,.22);
+  }
+  .stop:last-child .dot{left:24px;background:var(--kraft);box-shadow:0 0 0 4px rgba(138,104,67,.25);}
+  .wave-no{font-family:"Space Mono",monospace;font-size:11px;color:var(--ember);letter-spacing:.1em;}
+  .stop:last-child .wave-no{color:#C9A878;}
+  .wave-brand{font-family:"Noto Serif TC",serif;font-weight:700;font-size:20px;margin:2px 0 2px;}
+  .wave-date{font-family:"Space Mono",monospace;font-size:13px;color:var(--paper);font-weight:700;margin-bottom:8px;}
+  .wave-body{font-size:12.8px;color:#CFC3B4;line-height:1.65;}
+  .wave-body b{color:var(--paper);font-weight:700;}
+
+  /* execution */
+  .exec{display:grid;grid-template-columns:1fr 1fr;gap:13px;}
+  .ex{padding:2px 0;}
+  .ex .h{
+    font-size:13.5px;font-weight:700;color:var(--charcoal);
+    display:flex;align-items:center;gap:8px;margin-bottom:4px;
+  }
+  .ex .h::before{content:"";width:7px;height:7px;background:var(--ember);border-radius:1px;flex:none;}
+  .ex p{font-size:12.8px;color:var(--smoke);line-height:1.6;}
+
+  /* two-col: agenda + timeline */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:30px;}
+  .mini-h{
+    font-family:"Noto Serif TC",serif;font-weight:700;font-size:15px;
+    color:var(--charcoal);margin-bottom:12px;padding-bottom:7px;
+    border-bottom:1px solid var(--line);
+  }
+  .agenda{list-style:none;}
+  .agenda li{
+    font-size:13px;color:var(--ink);padding:5px 0 5px 22px;position:relative;
+  }
+  .agenda li::before{
+    content:"";position:absolute;left:0;top:11px;width:9px;height:9px;
+    border:1.5px solid var(--ember);border-radius:50%;
+  }
+  .tl{list-style:none;}
+  .tl li{display:flex;gap:12px;font-size:12.6px;padding:4px 0;align-items:baseline;}
+  .tl .d{font-family:"Space Mono",monospace;font-size:11px;color:var(--ember-deep);font-weight:700;flex:none;width:62px;}
+  .tl .t{color:var(--ink);}
+  .tl li.peak .t{font-weight:700;color:var(--charcoal);}
+
+  .foot{
+    padding:18px 44px 26px;
+    display:flex;justify-content:space-between;align-items:center;
+    border-top:1px solid var(--line);margin-top:8px;
+  }
+  .foot span{font-family:"Space Mono",monospace;font-size:10px;letter-spacing:.18em;color:var(--smoke);text-transform:uppercase;}
+
+  @media(max-width:680px){
+    .hero,.body{padding-left:24px;padding-right:24px;}
+    .hero h1{font-size:30px;}
+    .prod-grid,.exec,.split,.track,.scope-grid{grid-template-columns:1fr;}
+    .track::before{display:none;}
+    .stop,.stop:last-child{padding:24px 0 0 0;}
+    .stop:last-child .dot{left:0;}
+  }
+  @media print{
+    body{background:#fff;padding:0;}
+    .sheet{box-shadow:none;max-width:100%;}
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="eyebrow">行銷企劃提案 · Co-Brand Campaign</div>
+    <h1>柴窯火腿<span class="x">×</span>獻烘焙<span class="x">·</span>貝與果<br>雙品牌聯名企劃</h1>
+    <p class="lede">將既有供貨關係升級為雙品牌掛名聯名。柴窯持續供應龍眼木柴燻火腿，讓品牌互相「被看見」。聯名商品店內產品為主，分兩波錯開上市。</p>
+    <div class="meta-row">
+      <div class="meta-item"><div class="k">提案對象</div><div class="v">6/17 柴窯合作會議</div></div>
+      <div class="meta-item"><div class="k">合作品牌</div><div class="v">獻烘焙 · 貝與果</div></div>
+      <div class="meta-item"><div class="k">上市目標</div><div class="v">6/30 起 · 分兩波</div></div>
+    </div>
+  </header>
+
+  <div class="body">
+
+    <!-- 01 定位 -->
+    <section class="section">
+      <div class="sec-head"><span class="sec-num">01</span><span class="sec-title">合作定位</span><span class="sec-rule"></span></div>
+      <p class="lead-line">過去柴窯只是隱性原料，這次<strong>雙品牌掛名共同宣傳</strong>。產品力早已驗證過，升級的是品牌資產與社群聲量的互相導流。台中職人 × 台中職人，敘事天然成立。</p>
+    </section>
+
+    <!-- 02 產品 -->
+    <section class="section">
+      <div class="sec-head"><span class="sec-num">02</span><span class="sec-title">產品範圍</span><span class="sec-rule"></span></div>
+      <div class="prod-grid">
+        <div class="prod"><div class="brand">獻烘焙</div><div class="item">柴燻火腿圓可頌 — 甜系品牌開鹹食線</div></div>
+        <div class="prod"><div class="brand">貝與果</div><div class="item">柴燻火腿貝果堡 — 美式復古 × 柴燒</div></div>
+      </div>
+    </section>
+
+    <!-- 03 聯名範圍 -->
+    <section class="section">
+      <div class="sec-head"><span class="sec-num">03</span><span class="sec-title">聯名預計範圍</span><span class="sec-rule"></span></div>
+      <div class="scope-grid">
+        <div class="scope"><span class="no">01</span><div class="body-txt"><div class="t">品牌包裝</div><div class="d">聯名商品外包裝雙掛名設計</div></div></div>
+        <div class="scope"><span class="no">02</span><div class="body-txt"><div class="t">品牌貼紙</div><div class="d">封口貼／識別貼紙，雙方 LOGO 共用版</div></div></div>
+        <div class="scope"><span class="no">03</span><div class="body-txt"><div class="t">官網露出</div><div class="d">雙方官網互掛聯名專區與導流連結</div></div></div>
+        <div class="scope"><span class="no">04</span><div class="body-txt"><div class="t">雙方吉祥物使用</div><div class="d">互相授權品牌吉祥物於聯名素材</div></div></div>
+        <div class="scope"><span class="no">05</span><div class="body-txt"><div class="t">實體吉祥物 · LOGO 看板</div><div class="d">門市實體立牌、吉祥物公仔與聯名看板</div></div></div>
+      </div>
+    </section>
+
+    <!-- 04 SIGNATURE 雙波 -->
+    <section class="section">
+      <div class="sec-head"><span class="sec-num">04</span><span class="sec-title">上市策略：錯開兩波</span><span class="sec-rule"></span></div>
+      <div class="wave">
+        <div class="wave-cap">One Campaign · Two Waves · 同一聯名，炒兩波聲量</div>
+        <div class="track">
+          <div class="stop">
+            <span class="dot"></span>
+            <div class="wave-no">WAVE 01</div>
+            <div class="wave-brand">貝與果</div>
+            <div class="wave-date">06 / 30</div>
+            <div class="wave-body">搭上品牌煥新，<b>直接借 15 位 KOL 流量</b>。柴窯聯名鹹食正好佐證「不只賣貝果，而是更專業的烘焙店」——聯名當升級的證據，不搶主角。</div>
+          </div>
+          <div class="stop">
+            <span class="dot"></span>
+            <div class="wave-no">WAVE 02</div>
+            <div class="wave-brand">獻烘焙</div>
+            <div class="wave-date">暫定7 月中</div>
+            <div class="wave-body"><b>看效果優化上場</b>——哪款賣最好、文案、視覺補強，優化後再開一個全新話題點，聲量不斷。</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 執行 -->
+    <section class="section">
+      <div class="sec-head"><span class="sec-num">05</span><span class="sec-title">行銷執行重點</span><span class="sec-rule"></span></div>
+      <div class="exec">
+        <div class="ex"><div class="h">雙品牌聯名露出</div><p>「品牌 × 柴窯火腿製造所」雙掛名，封口貼＋故事插卡（背面柴窯工法＋雙品牌 IG QR）、門市立牌與統一店員話術。</p></div>
+        <div class="ex"><div class="h">借 KOL 流量</div><p>6/30 的 15 位 KOL 主打品牌升級，聯名品項自然帶入，零額外宣傳成本換取首波曝光。</p></div>
+        <div class="ex"><div class="h">職人質感社群</div><p>柴火、製程、台中職人對談為主軸，四週節奏：預告 → 工法故事 → 開賣 → UGC 收割。</p></div>
+        <div class="ex"><div class="h">看效果調整</div><p>貝與果先跑看效果，獻烘焙第二波帶優化版上場。</p></div>
+      </div>
+    </section>
+
+    <!-- 06 split: agenda + timeline -->
+    <section class="section">
+      <div class="sec-head"><span class="sec-num">06</span><span class="sec-title">會議重點與時程</span><span class="sec-rule"></span></div>
+      <div class="split">
+        <div>
+          <div class="mini-h">6/17 會議必談</div>
+          <ul class="agenda">
+            <li>雙品牌掛名規範（LOGO 格式、審核權限）</li>
+            <li>柴窯配合宣傳：粉專發文、製程素材授權</li>
+            <li>社群分工與開賣日同步發文</li>
+            <li>檔期定義：建議 8–12 週限定，到期再議</li>
+          </ul>
+        </div>
+        <div>
+          <div class="mini-h">關鍵時程</div>
+          <ul class="tl">
+            <li><span class="d">6/17</span><span class="t">會議談定授權</span></li>
+            <li><span class="d">6/18</span><span class="t">貝與果開始設計打樣</span></li>
+            <li><span class="d">6/25</span><span class="t">聯名視覺 · 插卡定稿</span></li>
+            <li><span class="d">6/26</span><span class="t">印刷品下單</span></li>
+            <li class="peak"><span class="d">6/30</span><span class="t">貝與果 上市</span></li>
+            <li class="peak"><span class="d">暫定7 月中</span><span class="t">獻烘焙聯名上市</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <div class="foot">
+    <span>柴窯火腿 × 雙品牌聯名</span>
+    <span>Internal Proposal · 2026.06</span>
+  </div>
+
+</div>
+</body>
+</html>
